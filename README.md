@@ -75,14 +75,7 @@ I am a Computer Science & Technology student at Bangladesh Sweden Polytechnic In
 - Contributed to Shopify App development, including application setup and integration work.
 - Worked with modern web technologies in a commerce-focused development environment.
 
-## Featured Projects
 
-| Project | Engineering Focus | Technology | Links |
-|:--|:--|:--|:--|
-| **BSPI Computer Club** | Community platform and club information system for BSPI students | Django · Python · HTML · CSS · JavaScript | [Repository](https://github.com/pritom-dey1/bspiclub) · **Live demo: not yet linked** |
-| **Red Hope** | Blood donor and receiver platform with location mapping, chat, notifications, and request management | Django · JavaScript · HTML · CSS | [Repository](https://github.com/pritom-dey1/Red-Hope) · [Live demo](https://zero-boundaries-hackathon.onrender.com/) |
-| **ProjectPulse** | Project progress and workflow-focused web application | Next.js · JavaScript · CSS | [Repository](https://github.com/pritom-dey1/ProjectPulse) · **Live demo: not yet linked** |
-| **Shopify App Development** | Shopify commerce application development and integration work | Shopify · TypeScript · JavaScript | [Repository](https://github.com/pritom-dey1/shopify-deploy-test) · **Live demo: private/public URL not provided** |
 
 ## Currently Exploring
 
